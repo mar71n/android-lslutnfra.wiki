@@ -2,23 +2,23 @@
 
 En este contexto de POO, donde clase ya tiene un significado fuerte, le voy a decir Lecciones.
 
-1. [Lección 01](leccion-1) 22/03/2016
+1. [Lección 01](leccion-01) 22/03/2016
 
-1. [Lección 02](leccion-2) 29/03/2016
+1. [Lección 02](leccion-02) 29/03/2016
 
-1. [Lección 03](leccion-3) 05/04/2016
+1. [Lección 03](leccion-03) 05/04/2016
 
-1. [Lección 04](leccion-4) 12/04/2016
+1. [Lección 04](leccion-04) 12/04/2016
 
-1. [Lección 05](leccion-5) 19/04/2016
+1. [Lección 05](leccion-05) 19/04/2016
 
-1. [Lección 06](leccion-6) 26/04/2016
+1. [Lección 06](leccion-06) 26/04/2016
 
-1. [Lección 07](leccion-7) 03/05/2016
+1. [Lección 07](leccion-07) 03/05/2016
 
-1. [Lección 08](leccion-8) 10/05/2016
+1. [Lección 08](leccion-08) 10/05/2016
 
-1. [Lección 09](leccion-9) 17/05/2016
+1. [Lección 09](leccion-09) 17/05/2016
 
 1. [Lección 10](leccion-10) 24/05/2016
 
